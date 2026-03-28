@@ -60,11 +60,11 @@ export default function About() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
                         <div className="bg-purple-50/80 dark:bg-white/5 border border-purple-100 dark:border-white/10 p-4 rounded-xl backdrop-blur-sm transition-colors">
                             <p className="text-sm text-gray-500 dark:text-gray-400">Experience</p>
-                            <p className="font-semibold text-gray-900 dark:text-white">3+ Years</p>
+                            <p className="font-semibold text-gray-900 dark:text-white">2+ Years</p>
                         </div>
                         <div className="bg-purple-50/80 dark:bg-white/5 border border-purple-100 dark:border-white/10 p-4 rounded-xl backdrop-blur-sm transition-colors">
                             <p className="text-sm text-gray-500 dark:text-gray-400">Projects</p>
-                            <p className="font-semibold text-gray-900 dark:text-white">20+ Completed</p>
+                            <p className="font-semibold text-gray-900 dark:text-white">5+ Completed</p>
                         </div>
                     </div>
 

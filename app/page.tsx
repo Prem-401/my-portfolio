@@ -9,6 +9,7 @@ import ParticlesBackground from "./components/ParticlesBackground";
 import Skills from "./components/skills";
 import Contact from "./components/contact";
 import About from "./components/About";
+import Experience from "./components/Experience";
 
 const skills = [
   "Java",
@@ -40,6 +41,7 @@ export default function Home() {
       <About />
       <Projects />
       <Skills />
+      <Experience />
       <Contact />
 
     </main>

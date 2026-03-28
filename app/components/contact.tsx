@@ -72,7 +72,7 @@ export default function Contact() {
                     <div className="flex justify-center space-x-6">
                         <motion.a
                             whileHover={{ scale: 1.2, color: "#0077b5" }}
-                            href="https://linkedin.com"
+                            href="https://www.linkedin.com/in/prem-bhandari-b05773264/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-gray-500 hover:text-[#0077b5] dark:text-gray-300 transition-colors"
@@ -82,7 +82,7 @@ export default function Contact() {
                         </motion.a>
                         <motion.a
                             whileHover={{ scale: 1.2, color: "#ffffff" }}
-                            href="https://github.com"
+                            href="https://github.com/Prem-401"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-gray-500 hover:text-[#171515] dark:text-gray-300 transition-colors"
@@ -92,7 +92,7 @@ export default function Contact() {
                         </motion.a>
                         <motion.a
                             whileHover={{ scale: 1.2, color: "#ea4335" }}
-                            href="mailto:example@gmail.com"
+                            href="mailto:bhandariprem004@gmail.com"
                             className="text-gray-500 hover:text-[#ea4335] dark:text-gray-300 transition-colors"
                             title="Email"
                         >
